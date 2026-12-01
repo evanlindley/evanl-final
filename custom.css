@@ -56,7 +56,20 @@ th {
 }
 
 
+/*** EXPERIENCE/HISTORY SECTION ***/
 
+.timeline-title {
+  margin-top: 50px;
+  margin-bottom: 20px;
+}
+
+
+
+/*** QUESTION SECTION ***/
+
+#faq {
+  padding-top: 20px;
+}
 
 /*** FOOTER ***/
 #footer-head {
