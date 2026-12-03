@@ -53,7 +53,7 @@
     <div class="navbar-start w-auto shrink-0">
       <!-- The logo, an inline SVG that recolors with the theme. Swap it for your
              Unit 5 logo, and img/favicon.svg with it. -->
-      <a class="flex items-center gap-2 text-xl font-extrabold tracking-tight" href="index.html">
+      <a class="flex items-center gap-2 text-xl font-extrabold tracking-tight" href="#main">
         <img id="nav-logo" src="img/BKPT Logo.png" />
         Billy Kane Painting and Tile
       </a>
@@ -62,54 +62,20 @@
       <!-- ===== HOMES MENU (wide screens) ===== -->
       <!-- Each home page has its own hero. Keep the one you like best
              as index.html, then delete the rest and this dropdown. -->
-      <details class="dropdown dropdown-end hidden lg:block">
-        <summary class="btn btn-ghost text-inherit text-base font-normal gap-1">Homes <svg class="size-4"
-            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-            stroke-linejoin="round" aria-hidden="true">
-            <path d="m6 9 6 6 6-6" />
-          </svg></summary>
-        <div
-          class="dropdown-content bg-base-100 text-base-content border border-base-content/10 rounded-box z-40 mt-3 w-[38rem] p-3 shadow-xl">
-          <ul class="grid grid-cols-3 gap-2">
-            <li>
-              <a class="block rounded-box p-2 hover:bg-base-200 focus-visible:bg-base-200" href="index.html">
-                <img class="aspect-video w-full rounded-field object-cover" src="img/office-wide.jpg" width="1920"
-                  height="1080" loading="lazy" alt="" />
-                <span class="mt-2 block font-semibold">Home 1</span>
-                <span class="block text-sm text-base-content/70">The headline first, the photo under it</span>
-              </a>
-            </li>
-            <li>
-              <a class="block rounded-box p-2 hover:bg-base-200 focus-visible:bg-base-200" href="index.html"
-                aria-current="page">
-                <img class="aspect-video w-full rounded-field object-cover" src="img/atrium-wide.jpg" width="1600"
-                  height="900" loading="lazy" alt="" />
-                <span class="mt-2 block font-semibold">Home 2</span>
-                <span class="block text-sm text-base-content/70">The nav over a full-screen photo slider</span>
-              </a>
-            </li>
-            <li>
-              <a class="block rounded-box p-2 hover:bg-base-200 focus-visible:bg-base-200" href="index-3.html">
-                <img class="aspect-video w-full rounded-field object-cover" src="img/laptop.jpg" width="1200"
-                  height="900" loading="lazy" alt="" />
-                <span class="mt-2 block font-semibold">Home 3</span>
-                <span class="block text-sm text-base-content/70">Dark and split, a short form beside three photos</span>
-              </a>
-            </li>
-          </ul>
-        </div>
-      </details>
+
       <!-- ===== END HOMES MENU (wide screens) ===== -->
       <!-- ===== LINKS (wide screens) ===== -->
       <ul class="menu menu-horizontal hidden lg:flex gap-1 text-base">
-        <li><a href="services.html">Services</a></li>
-        <li><a href="work.html">Work</a></li>
-        <li><a href="services.html#pricing">Pricing</a></li>
-        <li><a href="contact.html">Contact</a></li>
-        <li><a href="elements.html">Elements</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#history">About</a></li>
+        <li><a href="#feedback">Feedback</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact">Contact</a></li>
+
       </ul>
       <!-- ===== END LINKS (wide screens) ===== -->
-      <a class="btn btn-primary btn-sm md:btn-md" href="contact.html">Talk to us</a>
+      <a class="btn btn-primary btn-sm md:btn-md" href="#contact">Talk to us</a>
       <!-- ===== PHONE MENU ===== -->
       <details class="dropdown dropdown-end lg:hidden">
         <summary class="btn btn-ghost text-inherit btn-square" aria-label="Site pages"><svg class="size-6"
@@ -121,16 +87,12 @@
           </svg></summary>
         <ul
           class="menu dropdown-content bg-base-100 text-base-content border border-base-content/10 rounded-box z-40 mt-3 w-56 p-2 shadow-xl text-base">
-          <li class="menu-title">Homes</li>
-          <li><a href="old_index.html">Home 1</a></li>
-          <li><a href="index.html" aria-current="page">Home 2</a></li>
-          <li><a href="index-3.html">Home 3</a></li>
-          <li class="menu-title">Pages</li>
-          <li><a href="services.html">Services</a></li>
-          <li><a href="work.html">Work</a></li>
-          <li><a href="services.html#pricing">Pricing</a></li>
-          <li><a href="contact.html">Contact</a></li>
-          <li><a href="elements.html">Elements</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#history">About</a></li>
+          <li><a href="#feedback">Feedback</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
       </details>
       <!-- ===== END PHONE MENU ===== -->
@@ -342,43 +304,13 @@
     </section>
     <!-- ===== END NUMBERS ===== -->
 
-    <!-- ===== CASE ===== -->
-    <!-- One piece of work as a story: what they needed, what you did, what
-           changed. -->
-    <section
-      class="max-w-6xl mx-auto px-6 py-20 md:py-28 grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-16 items-center">
-      <img class="aspect-[4/3] w-full object-cover rounded-3xl shadow-xl order-last md:order-first" src="img/laptop.jpg"
-        data-reveal="left" width="1200" height="900" loading="lazy" alt="A designer at a laptop by a sunny window" />
-      <div>
-        <p class="text-primary font-bold uppercase tracking-widest text-xs mb-3">Case study</p>
-        <h2 class="text-3xl md:text-4xl font-extrabold tracking-tight mb-6">What we did for a client</h2>
-        <p class="opacity-80 mb-4">What they needed, in their words if you have them.</p>
-        <p class="opacity-80 mb-4">What you did, and what measurably changed. A number here is worth more than three
-          adjectives.</p>
-        <a class="link link-primary font-semibold inline-flex items-center gap-1 mb-8" href="work.html#case">Read the
-          whole story <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M5 12h14" />
-            <path d="m12 5 7 7-7 7" />
-          </svg></a>
-        <dl class="grid grid-cols-2 gap-6 border-t border-base-content/10 pt-6">
-          <div>
-            <dt class="text-sm opacity-80">Before</dt>
-            <dd class="text-3xl font-extrabold" data-count>00</dd>
-          </div>
-          <div>
-            <dt class="text-sm opacity-80">After</dt>
-            <dd class="text-3xl font-extrabold text-primary" data-count>00</dd>
-          </div>
-        </dl>
-      </div>
-    </section>
-    <!-- ===== END CASE ===== -->
+
+
 
     <!-- ===== CAROUSEL ===== -->
     <!-- Swipe it, scroll it, or use the arrows. One <figure> per slide: add,
            remove or reorder them. js/site.js adds the arrows and the dots. -->
-    <section class="py-20 md:py-28 border-t border-base-content/10" aria-labelledby="work-title">
+    <section id="work" class="py-20 md:py-28 border-t border-base-content/10" aria-labelledby="work-title">
       <div class="max-w-6xl mx-auto px-6" data-carousel>
         <div class="flex flex-wrap items-end justify-between gap-6 mb-10">
           <div class="max-w-2xl">
@@ -444,9 +376,22 @@
     </section>
     <!-- ===== END CAROUSEL ===== -->
 
+    <!-- COMPANY HISTORY SECTION -->
+
+    <section id="history" class="max-w-4xl mx-auto px-6 py-12" aria-labelledby="timeline-title">
+      <h2 id="timeline-title" class="tracking-tight text-3xl md:text-5xl font-bold mb-12 text-center">Billy Kane's
+        contracting experience
+      </h2>
+      <p class="mb-8 text-lg max-w-xl mx-auto">Billy Kane has over 20 years of experience as an independent contractor
+        working on the west side of Cleveland. He began doing general home and commercial improvement jobs in painting,
+        tile, plumbing, woodwork, and more. Today, he focuses on painting and tile.</p>
+    </section>
+
+    <!-- END COMPANY HISTORY SECTION -->
+
     <!-- ===== VOICES ===== -->
     <!-- Three real people, each with a name and a role. -->
-    <section class="bg-base-200 border-y border-base-content/10">
+    <section id="feedback" class="bg-base-200 border-y border-base-content/10">
       <div class="max-w-6xl mx-auto px-6 py-20 md:py-28">
         <h2 class="text-3xl md:text-4xl font-extrabold tracking-tight mb-12 text-center">What clients say</h2>
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -516,16 +461,6 @@
     <!-- ===== END VOICES ===== -->
 
 
-    <!-- COMPANY HISTORY SECTION -->
-
-    <section class="max-w-4xl mx-auto px-6 py-12" aria-labelledby="timeline-title">
-      <h2 id="timeline-title" class="tracking-tight text-3xl md:text-5xl font-bold mb-12 text-center">Billy Kane's
-        contracting experience
-      </h2>
-      <p class="mb-8 text-lg max-w-xl mx-auto">Billy Kane has over 20 years of experience as an independent contractor
-        working on the west side of Cleveland. He began doing general home and commercial improvement jobs in painting,
-        tile, plumbing, woodwork, and more. Today, he focuses on painting and tile.</p>
-    </section>
 
     <!-- ===== FAQ ===== -->
     <!-- The questions people actually ask, including the cost. name="faq" makes
@@ -560,7 +495,7 @@
       <div class="cta-panel max-w-5xl mx-auto rounded-3xl px-8 py-16 md:py-20 text-center">
         <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight mb-6">Start a conversation</h2>
         <p class="mb-8 text-lg max-w-xl mx-auto">One sentence saying what happens next — who replies, and how fast.</p>
-        <a class="btn btn-lg" href="contact.html">Talk to us</a>
+        <a class="btn btn-lg btn-primary" href="contact.html">Talk to us</a>
       </div>
     </section>
     <!-- ===== END THE ASK ===== -->
