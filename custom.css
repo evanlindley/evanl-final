@@ -75,6 +75,22 @@ th {
   box-shadow: 0 1px 0 color-mix(in oklch, var(--color-mutedred) 12%, transparent);
 }
 
+.nav-link {
+  transition: 0.3s ease-in-out;
+  border-radius: 20px;
+}
+
+.nav-link:hover {
+  color: var(--color-lightred);
+  background-color: var(--color-deepblue);
+  box-shadow: var(--color-darkblue) 2px 2px 5px;
+}
+
+.nav-link:active {
+  transition: ease-out;
+  color: var(--color-deepblue);
+  background-color: var(--color-lightred)
+}
 
 /*** EXPERIENCE/HISTORY SECTION ***/
 

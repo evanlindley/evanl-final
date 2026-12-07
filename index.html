@@ -66,12 +66,12 @@
       <!-- ===== END HOMES MENU (wide screens) ===== -->
       <!-- ===== LINKS (wide screens) ===== -->
       <ul class="menu menu-horizontal hidden lg:flex gap-1 text-base">
-        <li><a href="#services">Services</a></li>
-        <li><a href="#work">Work</a></li>
-        <li><a href="#history">About</a></li>
-        <li><a href="#feedback">Feedback</a></li>
-        <li><a href="#faq">FAQ</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li class="nav-link"><a href="#services">Services</a></li>
+        <li class="nav-link"><a href="#work">Work</a></li>
+        <li class="nav-link"><a href="#history">About</a></li>
+        <li class="nav-link"><a href="#feedback">Feedback</a></li>
+        <li class="nav-link"><a href="#faq">FAQ</a></li>
+        <li class="nav-link"><a href="#contact">Contact</a></li>
 
       </ul>
       <!-- ===== END LINKS (wide screens) ===== -->
@@ -87,12 +87,12 @@
           </svg></summary>
         <ul
           class="menu dropdown-content bg-base-100 text-base-content border border-base-content/10 rounded-box z-40 mt-3 w-56 p-2 shadow-xl text-base">
-          <li><a href="#services">Services</a></li>
-          <li><a href="#work">Work</a></li>
-          <li><a href="#history">About</a></li>
-          <li><a href="#feedback">Feedback</a></li>
-          <li><a href="#faq">FAQ</a></li>
-          <li><a href="#contact">Contact</a></li>
+          <li class="nav-link"><a href="#services">Services</a></li>
+          <li class="nav-link"><a href="#work">Work</a></li>
+          <li class="nav-link"><a href="#history">About</a></li>
+          <li class="nav-link"><a href="#feedback">Feedback</a></li>
+          <li class="nav-link"><a href="#faq">FAQ</a></li>
+          <li class="nav-link"><a href="#contact">Contact</a></li>
         </ul>
       </details>
       <!-- ===== END PHONE MENU ===== -->
@@ -122,7 +122,7 @@
                 home paint and tile jobs</h1>
               <p class="text-xl md:text-2xl mb-10 max-w-2xl">Turn your house into the home you want.</p>
               <div class="flex flex-col sm:flex-row gap-3 ">
-                <a class="btn btn-lg btn-primary" href="contact.html">Contact</a>
+                <a class="btn btn-lg btn-primary" href="#contact">Contact</a>
               </div>
             </div>
           </div>
@@ -137,12 +137,12 @@
               <p
                 class="inline-flex items-center gap-2 rounded-full bg-black/50 px-4 py-1.5 text-sm font-semibold tracking-wide mb-8">
                 An independent contractor with know-how</p>
-              <h2 class="text-5xl md:text-7xl lg:text-8xl font-extrabold leading-[1.02] tracking-tight mb-8">Experience
+              <h2 class="text-5xl md:text-7xl lg:text-8xl font-extrabold leading-[1.02] tracking-tight mb-8">Experience,
                 when the job matters</h2>
               <p class="text-xl md:text-2xl mb-10 max-w-2xl">Job estimates are the first step.
               </p>
               <div class="flex flex-col sm:flex-row gap-3 ">
-                <a class="btn btn-lg btn-primary" href="services.html">Get your free estimate</a>
+                <a class="btn btn-lg btn-primary" href="#services">Get your free estimate</a>
               </div>
             </div>
           </div>
@@ -379,12 +379,17 @@
     <!-- COMPANY HISTORY SECTION -->
 
     <section id="history" class="max-w-4xl mx-auto px-6 py-12" aria-labelledby="timeline-title">
-      <h2 id="timeline-title" class="tracking-tight text-3xl md:text-5xl font-bold mb-12 text-center">Billy Kane's
-        contracting experience
+      <h2 id="timeline-title" class="tracking-tight text-3xl md:text-5xl font-bold mb-12 text-center">About Billy Kane
+      </h2>
+      <h2 id="timeline-title" class="tracking-tight text-3xl md:text-5xl font-bold mb-12 text-center">Contracting
+        Experience
       </h2>
       <p class="mb-8 text-lg max-w-xl mx-auto">Billy Kane has over 20 years of experience as an independent contractor
-        working on the west side of Cleveland. He began doing general home and commercial improvement jobs in painting,
-        tile, plumbing, woodwork, and more. Today, he focuses on painting and tile.</p>
+        working out of Fairview Park, OH, and serving the west side of Cleveland and the western suburbs. He began doing
+        general home and commercial improvement jobs in painting,
+        tile, plumbing, woodwork, and more. Today, he focuses on painting and tile. He has worked with realtors,
+        homeowners, and business owners alike to liven up homes and shops of all types. He works solo, but will
+        sometimes hire subcontractors to help on a particular job. </p>
     </section>
 
     <!-- END COMPANY HISTORY SECTION -->
@@ -466,24 +471,22 @@
     <!-- The questions people actually ask, including the cost. name="faq" makes
            opening one close the others. -->
     <section id="faq" class="max-w-3xl mx-auto px-6 py-20 md:py-28">
-      <h2 class="text-3xl md:text-4xl font-extrabold tracking-tight mb-10">Questions</h2>
+      <h2 class="text-3xl md:text-4xl font-extrabold tracking-tight mb-10">Questions?</h2>
       <div class="space-y-3">
         <details class="collapse collapse-arrow border border-base-content/10 bg-base-100" name="faq" open>
-          <summary class="collapse-title font-bold">What does it cost?</summary>
-          <div class="collapse-content"><span class="opacity-80">Answer it. A page that will not say is a page people
-              leave.</span> <a class="link link-primary" href="services.html#pricing">See pricing</a>.</div>
+          <summary class="collapse-title font-bold">How much does each job cost?</summary>
+          <div class="collapse-content"><span class="opacity-80">Job costs depend on size and type. Find out with a free
+              estimate!</div>
         </details>
         <details class="collapse collapse-arrow border border-base-content/10 bg-base-100" name="faq">
-          <summary class="collapse-title font-bold">How long does it take?</summary>
-          <div class="collapse-content opacity-80">Answer it, with a range if you must.</div>
+          <summary class="collapse-title font-bold">Can I book a service online?</summary>
+          <div class="collapse-content opacity-80">No, <a class="link link-primary" href="#contact">contact</a> Billy
+            Kane through email or phone.</div>
         </details>
         <details class="collapse collapse-arrow border border-base-content/10 bg-base-100" name="faq">
-          <summary class="collapse-title font-bold">What do you need from me?</summary>
-          <div class="collapse-content opacity-80">Answer it. This is the one that wins the job.</div>
-        </details>
-        <details class="collapse collapse-arrow border border-base-content/10 bg-base-100" name="faq">
-          <summary class="collapse-title font-bold">What if it is not working?</summary>
-          <div class="collapse-content opacity-80">Say what happens. A clear exit makes it easier to say yes.</div>
+          <summary class="collapse-title font-bold">What areas do you serve?</summary>
+          <div class="collapse-content opacity-80">The west side of Cleveland and western suburbs are all covered.
+            Contact for specific details!</div>
         </details>
       </div>
     </section>
@@ -491,11 +494,14 @@
 
     <!-- ===== THE ASK ===== -->
     <!-- The same ask as the hero, not a new one. -->
-    <section class="px-6 py-20 md:py-28">
-      <div class="cta-panel max-w-5xl mx-auto rounded-3xl px-8 py-16 md:py-20 text-center">
-        <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight mb-6">Start a conversation</h2>
-        <p class="mb-8 text-lg max-w-xl mx-auto">One sentence saying what happens next — who replies, and how fast.</p>
-        <a class="btn btn-lg btn-primary" href="contact.html">Talk to us</a>
+    <section class="px-6 py-20 md:py-28" id="contact">
+      <div class=" cta-panel max-w-5xl mx-auto rounded-3xl px-8 py-16 md:py-20 text-center">
+        <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight mb-6">Contact to set up a free estimate</h2>
+        <btn class="btn btn-lg btn-primary" href="contact.html">
+          <p>email: willgkane@gmail.com</p>
+          <br>
+          <p>phone: 216-xxx-xxxx</p>
+        </btn>
       </div>
     </section>
     <!-- ===== END THE ASK ===== -->
