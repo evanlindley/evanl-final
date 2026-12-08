@@ -1,8 +1,7 @@
 /*** COLORS
 https://coolors.co/palette/800016-a0001c-c00021-ff002b-ffffff-407ba7-004e89-002962-00043a
 ***/
-
-body {
+[data-theme='painter'] {
   --color-lightblue: #7bb5e2;
   --color-darkred: #800016;
   --color-mutedred: #C00021;
@@ -10,10 +9,18 @@ body {
   --color-darkblue: #002962;
   --color-deepblue: #00043A;
   --color-clean: #ffffff;
-
   --color-bg: var(--color-lightblue);
   --color-primary: var(--color-mutedred);
+}
 
+/** TURN OFF DAISY STUFF WE DON"T WANT **/
+/*** NAV: turn off daisyUI's dark "active link" box ***/
+.navbar .menu {
+  --menu-active-bg: transparent;
+  --menu-active-fg: currentColor;
+}
+
+body {
   background-color: var(--color-bg);
 }
 
@@ -45,16 +52,15 @@ th {
 /*** BUTTON EFFECTS ***/
 
 .btn-primary {
-  border-radius: 8px;
+  padding-left: 30px;
+  padding-right: 30px;
+  border-radius: 20px;
   transition: 0.3s ease-in-out;
   border-color: var(--color-lightblue);
 }
 
 .btn-primary:hover {
   background-color: var(--color-lightblue);
-  padding-left: 30px;
-  padding-right: 30px;
-  border-radius: 20px;
   color: var(--color-mutedred);
   border-color: var(--color-mutedred);
 }
@@ -95,13 +101,28 @@ th {
 /*** EXPERIENCE/HISTORY SECTION ***/
 
 #history {
-  margin-top: 50px;
-  margin-bottom: 50px;
-  background-color: var(--color-darkblue);
+  margin-top: 20px;
+  margin-bottom: 20px;
   color: var(--color-clean);
-  border-radius: 16px;
 }
 
+#hist-title {
+  color: black;
+}
+
+.collapse-title {
+  font-size: 25px;
+  font-family: "Prata", serif;
+}
+
+.collapse-content {
+  font-size: 18px;
+}
+
+.accordian {
+  background-color: var(--color-deepblue);
+  border-color: var(--color-darkblue);
+}
 
 
 /*** QUESTION SECTION ***/
