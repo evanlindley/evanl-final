@@ -72,6 +72,14 @@ th {
   max-width: 40px;
   min-height: 20px;
   min-width: 20px;
+  border-radius: 10px;
+  border-color: black;
+  border-width: 2px;
+  transition: 0.3s ease-in-out;
+}
+
+#nav-logo:hover {
+  border-radius: 20px;
 }
 
 .nav-over.is-solid {
@@ -125,6 +133,30 @@ th {
 }
 
 
+/*** CUSTOMER FEEDBACK SECTION ***/
+
+#feedback {
+  background-color: var(--color-clean);
+}
+
+.feedback-card {
+  border-color: black;
+  border-width: 2px;
+  border-radius: 20px;
+}
+
+#rc-quote {
+  background-color: var(--color-deepblue);
+}
+
+#wz-quote {
+  background-color: var(--color-darkred);
+}
+
+#th-quote {
+  background-color: var(--color-darkblue);
+}
+
 /*** QUESTION SECTION ***/
 
 #faq {
@@ -142,4 +174,12 @@ th {
   max-width: 50px;
   min-height: 20px;
   min-width: 20px;
+  border-radius: 10px;
+  border-color: black;
+  border-width: 2px;
+  transition: 0.3s ease-in-out;
+}
+
+#footer-logo:hover {
+  border-radius: 20px;
 }
